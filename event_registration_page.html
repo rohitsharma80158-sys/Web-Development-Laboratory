@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 - Event Registration</title>
+</head>
+<body>
+  <header>
+    <h1>TechFest 2026 – Online Event Registration</h1>
+    <p>
+      Register for our annual inter-college technical symposium featuring coding sprints,
+      robotics showcases, and design workshops.
+    </p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Participant Details</legend>
+
+        <div>
+          <label for="fullname">Full Name:</label><br>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        </div>
+        <br>
+
+        <div>
+          <label for="email">Email Address:</label><br>
+          <input type="email" id="email" name="email" placeholder="student@example.edu" required>
+        </div>
+        <br>
+
+        <div>
+          <label for="phone">Phone Number:</label><br>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+        </div>
+        <br>
+
+        <div>
+          <label for="dob">Date of Birth:</label><br>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+      </fieldset>
+      <br>
+
+      <fieldset>
+        <legend>Event Category</legend>
+
+        <div>
+          <label for="track">Select Track (Dropdown):</label><br>
+          <select id="track" name="track" required>
+            <option value="">-- Choose a category --</option>
+            <option value="hackathon">24-Hour Hackathon</option>
+            <option value="uiux">UI/UX Design Sprint</option>
+            <option value="quiz">Tech Quiz</option>
+            <option value="paper">Paper Presentation</option>
+          </select>
+        </div>
+        <br>
+
+        <div>
+          <span>Participation Mode (Radio):</span><br>
+          <input type="radio" id="solo" name="mode" value="solo" required>
+          <label for="solo">Solo</label>
+
+          <input type="radio" id="team" name="mode" value="team">
+          <label for="team">Team</label>
+        </div>
+      </fieldset>
+      <br>
+
+      <div>
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions and code of conduct.</label>
+      </div>
+      <br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 420px;
+      margin: 3rem auto;
+      padding: 1.5rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+    }
+    .inputs { display: flex; gap: 0.75rem; margin-bottom: 1rem; }
+    input { flex: 1; padding: 0.6rem; font-size: 1rem; }
+    .actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
+    button { padding: 0.65rem; font-size: 1.1rem; cursor: pointer; }
+    #result { margin-top: 1.25rem; font-size: 1.15rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Simple Calculator</h1>
+
+  <div class="inputs">
+    <input type="number" id="num1" placeholder="First number" step="any">
+    <input type="number" id="num2" placeholder="Second number" step="any">
+  </div>
+
+  <div class="actions">
+    <button type="button" id="btn-add" aria-label="Add">+</button>
+    <button type="button" id="btn-sub" aria-label="Subtract">&minus;</button>
+    <button type="button" id="btn-mul" aria-label="Multiply">&times;</button>
+    <button type="button" id="btn-div" aria-label="Divide">&divide;</button>
+  </div>
+
+  <p id="result">Result: —</p>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
