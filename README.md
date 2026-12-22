@@ -1,4 +1,4 @@
-# Web Development Lab - Set B (RU-100-01-00002-V2)
+# Web Development Lab 
 
 This repository contains the five unit-wise practical solutions for the **Web Development: HTML, CSS, and JavaScript** laboratory course at Rungta International Skills University, Bhilai.
 
@@ -47,6 +47,6 @@ Practical 5 is published using GitHub Pages:
 
 ## Author
 
-- **Name:** <Your Name>
-- **Enrollment No.:** <Your Enrollment Number>
+- **Name:** < ROHIT KUMAR SHARMA >
+- **Enrollment No.:** <RU-26-00294>
 - **Course:** Web Development Laboratory (RU-100-01-00002-V2)
