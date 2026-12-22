@@ -48,5 +48,5 @@ Practical 5 is published using GitHub Pages:
 ## Author
 
 - **Name:** < ROHIT KUMAR SHARMA >
-- **Enrollment No<RU-26-00294>
+- **Enrollment No:** <RU-26-00294>
 - **Course:** Web Development Laboratory (RU-100-01-00002-V2)
